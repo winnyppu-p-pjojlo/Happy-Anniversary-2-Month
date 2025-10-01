@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Happy Anniversary 2 Month</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f2f2f2;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+    }
+    header {
+        background: #333;
+        color: white;
+        padding: 15px 0;
+        font-size: 24px;
+        text-align: center;
+    }
+    main {
+        flex: 1;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center; /* จัดแนวกลางทั้งแนวตั้งและแนวนอน */
+    }
+    h1 {
+        margin-bottom: 10px;
+    }
+    p {
+        margin-bottom: 20px;
+    }
+    img {
+        max-width: 300px;
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        margin-bottom: 20px;
+    }
+    /* สไตล์ปุ่ม */
+    .btn {
+        padding: 10px 20px;
+        font-size: 16px;
+        border: none;
+        background: #0078d7;
+        color: white;
+        cursor: pointer;
+        border-radius: 8px;
+        display: block;
+        margin: 20px auto;
+        transition: background 0.3s;
+    }
+    .btn:hover {
+        background: #005bb5;
+    }
+
+    /* สไตล์ Modal */
+    .modal {
+        display: none; /* ซ่อนตอนเริ่มต้น */
+        position: fixed;
+        z-index: 999;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        overflow: auto;
+        background-color: rgba(0,0,0,0.5);
+    }
+    .modal-content {
+        background-color: #fff;
+        margin: 10% auto;
+        padding: 20px;
+        border-radius: 10px;
+        width: 80%;
+        max-width: 600px;
+        font-family: Arial, sans-serif;
+        position: relative;
+    }
+    /* ปุ่มปิดกล่อง */
+    .close {
+        position: absolute;
+        top: 10px;
+        right: 15px;
+        font-size: 24px;
+        font-weight: bold;
+        color: #555;
+        cursor: pointer;
+        transition: color 0.3s;
+    }
+    .close:hover {
+        color: #000;
+    }
+    /* ข้อความในกล่อง */
+    .modal-body {
+        white-space: pre-line; /* คงบรรทัดใหม่ */
+        line-height: 1.5;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    💖 สุขสันต์วันครบรอบ 2 เดือน 💖
+</header>
+
+<main>
+    <h1>I LOVE YOU</h1>
+    <p>ขอบคุณที่อยู่ด้วยกันมา 2 เดือนนะค้าบ</p>
+    <!-- ใส่รูปภาพ -->
+    <img src="G:/MyWebSite/Love.jpg" alt="ภาพคู่ของเรา" />
+    <!-- ปุ่มเปิดกล่องข้อความ -->
+    <button class="btn" onclick="document.getElementById('myModal').style.display='block'">
+        กดปุ่มนี้จิ 👉👈
+    </button>
+</main>
+
+<footer>
+    Happy Anniversary
+</footer>
+
+<!-- กล่อง Modal -->
+<div id="myModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="document.getElementById('myModal').style.display='none'">&times;</span>
+        <h2>💖🌹 สุขสันต์วันครบรอบ 2 เดือน 💖🌹</h2>
+        <div class="modal-body">
+            ขอบคุณที่อยู่ด้วยกันมา 2 เดือนนะค้าบ<br>
+            ขอบคุณที่พาไปเที่ยวและเลี้ยงดู<br>
+            ขอบคุณในหลายๆ เรื่องนะค้าบ<br>
+            เรื่องบางเรื่องที่น้อยใจหรือเข้าใจผิดกันบ้าง ขอโทษนะค้าบ<br>
+            เค้ารักเธอนะ อยู่ข้างๆ ไปนานๆ น้าาา 💖<br><br>
+            เค้ารักเปรียวที่สุดเลยยยยยย 💖💖💖
+        </div>
+    </div>
+</div>
+
+<script>
+    // ถ้าต้องการคลิกนอกกล่องเพื่อปิด
+    window.onclick = function(event) {
+        var modal = document.getElementById('myModal');
+        if (event.target == modal) {
+            modal.style.display = "none";
+        }
+    }
+</script>
+
+</body>
+</html>
